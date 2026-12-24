@@ -17,7 +17,7 @@
 
 <p align="center">
   <strong>Find your name, find your voice.</strong>
-  <br><br>
+  <br>
   <span>✦ ✦ ✦ ✦ ✦ ✦ ✦</span>
   <br><br>
 </p>
