@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/dewdusendanayake/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-DB5B9A?style=for-the-badge" alt="Connect with Dewdu on LinkedIn" /></a>
   <a href="mailto:hdsendanayake01@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-9B72CF?style=for-the-badge" alt="Email Dewdu" /></a>
-  <a href="https://github.com/DewduSendanayake?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_my_work-6654A3?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
+  <a href="https://github.com/DewduSendanayake?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_my_work-2878C8?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
 </p>
 
 
@@ -25,7 +25,7 @@
 
 Hi there! I'm **Dewdu Sendanayake**, am **Associate AI Scientist at Pearson** and a final-year **Data Science undergraduate at SLIIT**.
 
-I enjoy connecting data, technology, and an understanding of people. My projects span applied machine learning, AI assistants, data engineering, and interactive applications—with a particular interest in making complex ideas useful and understandable.
+I enjoy connecting data, technology, and an understanding of people. My projects span applied machine learning, AI assistants, data engineering, and interactive applications with a particular interest in making complex ideas useful and understandable.
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width="100" alt="Animated profile companion">
 
@@ -35,7 +35,7 @@ I enjoy connecting data, technology, and an understanding of people. My projects
 - 🎓 **Research:** worked on the research project on multimodal anxiety vulnerability mapping and escalation forecasting, with a focus on wearable physiological sensing and forecasting.
 - 🧠 **Perspective:** a psychology diploma holder interested in human behaviour, mental health, and thoughtful technology.
 - 🌱 **Growing toward:** roles that connect technical teams, clear communication, project delivery, and people.
-- 🧙🏻‍♀️ **Beyond work:** space and NASA, aesthetic design, women in STEM, and a little Ravenclaw curiosity.
+- 🧙🏻‍♀️ **Beyond work:** space and NASA, aesthetic design, women in STEM and a little Ravenclaw curiosity.
 
 ## <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="28" alt="Rolling cat animation" /> Selected Projects
 
