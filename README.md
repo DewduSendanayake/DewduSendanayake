@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/dewdusendanayake/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-DB5B9A?style=for-the-badge" alt="Connect with Dewdu on LinkedIn" /></a>
   <a href="mailto:hdsendanayake01@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-9B72CF?style=for-the-badge" alt="Email Dewdu" /></a>
-  <a href="https://github.com/DewduSendanayake?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_my_work-2878C8?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
+  <a href="https://github.com/DewduSendanayake?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_my_work-5B8DEF?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
 </p>
 
 
