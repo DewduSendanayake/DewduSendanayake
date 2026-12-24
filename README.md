@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Data Science · AI/ML · Psychology &amp; Human-Centred Technology</strong>
+  <strong>Data Science · AI/ML · Backend Development · Psychology</strong>
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 Hi there! I'm **Dewdu Sendanayake**, am **Associate AI Scientist at Pearson** and a final-year **Data Science undergraduate at SLIIT**.
 
-I enjoy connecting data, technology, and an understanding of people. My projects span applied machine learning, AI assistants, data engineering, and interactive applications with a particular interest in making complex ideas useful and understandable.
+My work sits at the intersection of machine learning, applied AI, and human behaviour. I've explored problems ranging from predicting learner difficulties through behavioural data to building AI-powered learning assistants, recommender systems, and multimodal research solutions. What interests me most is the challenge of turning complex problems into well-reasoned solutions: finding meaningful signals in data, understanding the limitations of a model, and making technology work in a real-world context. With a background in psychology, I bring an additional perspective to the way I approach technical problems, particularly when understanding human behaviour is part of the answer.
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width="100" alt="Animated profile companion">
 
