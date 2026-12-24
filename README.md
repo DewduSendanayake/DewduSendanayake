@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Data Science · AI/ML · Backend Development · Psychology</strong>
+  <strong>Data Science · AI/ML · Software Development · Psychology</strong>
 </p>
 
 <p align="center">
