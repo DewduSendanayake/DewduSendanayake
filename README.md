@@ -14,6 +14,16 @@
   <a href="https://github.com/DewduSendanayake?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore_my_work-6654A3?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
 </p>
 
+
+<p align="center">
+  <br>
+  <span>✦ ✦ ✦ ✦ ✦ ✦ ✦</span>
+  <br><br>
+  <strong>Find your name, find your voice.</strong>
+  <br><br>
+</p>
+
+
 Hi there! I'm **Dewdu Sendanayake**, am **Associate AI Scientist at Pearson** and a final-year **Data Science undergraduate at SLIIT**.
 
 I enjoy connecting data, technology, and an understanding of people. My projects span applied machine learning, AI assistants, data engineering, and interactive applications—with a particular interest in making complex ideas useful and understandable.
