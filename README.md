@@ -109,7 +109,7 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 | **Software & application development** | FastAPI, Flask, React, Node.js, Express, Pydantic, GraphQL, MongoDB, Flutter |
 | **Cloud & development tools** | AWS, Azure, Docker, Git, GitHub, CI/CD, Harness, Linux/Unix |
 
-## 🌙 GitHub Activity
+### GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DewduSendanayake&show=prs,prs_merged&hide=issues&show_icons=true&theme=radical" alt="Dewdu's GitHub stats" />
