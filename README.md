@@ -110,12 +110,17 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 | **Cloud & development tools** | AWS, Azure, Docker, Git, GitHub, CI/CD, Harness, Linux/Unix |
 
 <p align="center">
-  <span>✦ ✦ ✦ ✦ ✦ ✦ ✦</span>
   <br><br>
+  <span>✦ ✦ ✦ ✦ ✦ ✦ ✦</span>
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DewduSendanayake&show=prs,prs_merged&hide=issues&show_icons=true&theme=radical" alt="Dewdu's GitHub stats" />
+</p>
+
+<p align="center">
+  <span>✦ ✦ ✦ ✦ ✦ ✦ ✦</span>
+  <br><br>
 </p>
 
 ## <img src="https://emojis.slackmojis.com/emojis/images/1588315024/8823/hyperkitty.gif?1588315024" width="26" alt="Animated cat" /> Let's Connect!
