@@ -56,7 +56,7 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 
 **Explore the work:** [Research overview](https://github.com/DewduSendanayake/Multimodal-Digital-Biomarkers-for-Personalized-Anxiety-Vulnerability-and-Escalation-Forecasting) · [Aura mobile app](https://github.com/DewduSendanayake/anxiety_mobile_app) · [Chest-strap firmware](https://github.com/DewduSendanayake/Aura-Biomonitor) · [Research website source](https://github.com/DewduSendanayake/Anxiety_Research_Website)
 
-### ✨ More to Explore
+### More to Explore
 
 <details>
 <summary><strong>Applied AI, machine learning &amp; automation</strong></summary>
