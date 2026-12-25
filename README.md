@@ -29,11 +29,11 @@ My work sits at the intersection of machine learning, applied AI, and human beha
 
 ## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50" alt="Animated cat"> About Me
 
-- 💼 **Currently:** gaining industry experience in data science at Pearson while completing my degree.
-- 🎓 **Research:** research paper published on the project on multimodal anxiety vulnerability mapping and escalation forecasting, with a focus on wearable physiological sensing and forecasting.
-- 🧠 **Perspective:** a psychology diploma holder interested in human behaviour, mental health, and thoughtful technology.
-- 🌱 **Growing toward:** roles that connect technical teams, clear communication, project delivery, and people.
-- 🧙🏻‍♀️ **Beyond work:** space and NASA, aesthetic design, women in STEM and a little Ravenclaw curiosity.
+- **Currently:** gaining industry experience in data science at Pearson, while awaiting graduation.
+- **Research:** research paper published on the project on multimodal anxiety vulnerability mapping and escalation forecasting, with a focus on wearable physiological sensing and forecasting.
+- **Perspective:** a psychology diploma holder interested in human behaviour, mental health, and thoughtful technology.
+- **Growing toward:** roles that connect technical teams, clear communication, project delivery, and people.
+- **Beyond work:** space and NASA, aesthetic design, women in STEM and a little Ravenclaw curiosity.
 
 ## <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="28" alt="Rolling cat animation" /> Selected Projects
 
