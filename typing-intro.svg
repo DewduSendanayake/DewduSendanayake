@@ -1,0 +1,74 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="60"
+     viewBox="0 0 800 60">
+
+  <style>
+    text {
+      font-family: 'Fira Code', monospace;
+      font-size: 25px;
+      font-weight: 500;
+      text-anchor: middle;
+    }
+
+    .pink { fill: #DB5B9A; }
+    .purple { fill: #9B72CF; }
+    .blue { fill: #5B8DEF; }
+
+    .line {
+      clip-path: inset(0 100% 0 0);
+    }
+
+    .pink-line {
+      animation: first 18s infinite;
+    }
+
+    .purple-line {
+      animation: second 18s infinite;
+    }
+
+    .blue-line {
+      animation: third 18s infinite;
+    }
+
+    @keyframes first {
+      0%, 2% { clip-path: inset(0 100% 0 0); }
+      2% { animation-timing-function: steps(31, end); }
+      14% { clip-path: inset(0 0 0 0); }
+      20% { clip-path: inset(0 0 0 0); }
+      20% { animation-timing-function: steps(31, end); }
+      32%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+
+    @keyframes second {
+      0%, 35% { clip-path: inset(0 100% 0 0); }
+      35% { animation-timing-function: steps(19, end); }
+      47% { clip-path: inset(0 0 0 0); }
+      53% { clip-path: inset(0 0 0 0); }
+      53% { animation-timing-function: steps(19, end); }
+      65%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+
+    @keyframes third {
+      0%, 68% { clip-path: inset(0 100% 0 0); }
+      68% { animation-timing-function: steps(34, end); }
+      80% { clip-path: inset(0 0 0 0); }
+      86% { clip-path: inset(0 0 0 0); }
+      86% { animation-timing-function: steps(34, end); }
+      98%, 100% { clip-path: inset(0 100% 0 0); }
+    }
+  </style>
+
+  <text x="400" y="38" class="pink line pink-line">
+    Hello! I am Dewdu Sendanayake 🌸
+  </text>
+
+  <text x="400" y="38" class="purple line purple-line">
+    Nice to meet you 💜
+  </text>
+
+  <text x="400" y="38" class="blue line blue-line">
+    Hope you have a great day ahead! 🪄
+  </text>
+
+</svg>
