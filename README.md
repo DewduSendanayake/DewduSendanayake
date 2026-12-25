@@ -1,7 +1,5 @@
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=FF69B4&center=true&vCenter=true&width=800&lines=Hello!+I+am+Dewdu+Sendanayake%F0%9F%8C%B8;Nice+to+meet+you%E2%98%BA%EF%B8%8F;Hope+you+have+a+great+day+ahead!%F0%9F%AA%84" alt="Typing SVG" />
-  </a>
+  <img src="./typing-intro.svg" width="800" alt="Dewdu Sendanayake" />
 </p>
 
 <p align="center">
