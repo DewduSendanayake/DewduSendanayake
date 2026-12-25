@@ -59,7 +59,7 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 ### ✨ More to Explore
 
 <details>
-<summary><strong>🤖 Applied AI, machine learning &amp; automation</strong></summary>
+<summary><strong>Applied AI, machine learning &amp; automation</strong></summary>
 
 - **[AutoQuill](https://github.com/DewduSendanayake/AutoQuill)** — Gmail extension connecting inquiry processing with AI-generated replies and PDF quotations.
 - **[YummyCrew](https://github.com/DewduSendanayake/Yummy-Crew)** — experimental food recommendations using cooperating AI agents and vector retrieval.
@@ -73,7 +73,7 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 </details>
 
 <details>
-<summary><strong>📈 Data engineering, dashboards &amp; statistical analysis</strong></summary>
+<summary><strong>Data engineering, dashboards &amp; statistical analysis</strong></summary>
 
 - **[ODI Cricket Analytics](https://github.com/DewduSendanayake/ODI-Cricket-Analytics)** — Snowflake ELT from nested match JSON to dimensional analytics.
 - **[Spotify Dashboard](https://github.com/DewduSendanayake/Spotify-PowerBI-Dashboard)** — music data enrichment and interactive Power BI storytelling.
@@ -85,7 +85,7 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 </details>
 
 <details>
-<summary><strong>🌸 Web, mobile &amp; creative applications</strong></summary>
+<summary><strong>Web, mobile &amp; creative applications</strong></summary>
 
 - **[AthletiSense](https://github.com/DewduSendanayake/AthletiSense)** — wearable telemetry, cloud synchronization, and athletic-performance analytics.
 - **[Nexora](https://github.com/DewduSendanayake/Nexora)** — a culinary learning platform with learning plans and progress tracking.
@@ -98,16 +98,16 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 
 </details>
 
-## 🛠️ Tools & Technologies
+## 🛠️ Technologies & Tools
 
 | Area | Technologies |
 | :--- | :--- |
-| **Data & analysis** | Python, R, SQL, pandas, NumPy, Jupyter, Matplotlib, Seaborn |
-| **Machine learning** | scikit-learn, TensorFlow, Keras, PyTorch, LightGBM, XGBoost, OpenCV |
-| **Language & retrieval** | LangChain, LangGraph, CrewAI, Sentence Transformers, FAISS, CLIP |
-| **BI & data engineering** | Power BI, Tableau, Excel, Snowflake, SQL Server, SSIS, SSAS, Oracle |
-| **Applications** | FastAPI, Flask, Streamlit, React, Spring Boot, Flutter, Kotlin, JavaScript |
-| **Cloud & collaboration** | AWS, Git, GitHub, REST APIs |
+| **Programming languages** | Python, Java, JavaScript, C++, SQL, Kotlin |
+| **Machine learning & AI** | PyTorch, TensorFlow, Keras, Scikit-learn, Hugging Face, XGBoost, LightGBM, OpenCV, CLIP, OpenAI, Llama, Mistral |
+| **Language & retrieval** | LangChain, LangGraph, CrewAI, Langfuse |
+| **Data science & BI** | Pandas, NumPy, Matplotlib, Snowflake, InfluxDB, Power BI, Tableau, Streamlit |
+| **Software & application development** | FastAPI, Flask, React, Node.js, Express, Pydantic, GraphQL, MongoDB, Flutter |
+| **Cloud & development tools** | AWS, Azure, Docker, Git, GitHub, CI/CD, Harness, Linux/Unix |
 
 ## 🌙 GitHub Activity
 
