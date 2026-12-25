@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./typing-intro.svg" width="800" alt="Dewdu Sendanayake" />
+  <img src="./typing-intro.svg" width="800" alt="intro" />
 </p>
 
 <p align="center">
@@ -98,7 +98,7 @@ The wider project connects a custom chest strap, a mobile research app, and serv
 
 </details>
 
-## 🛠️ Tools I've Worked With
+## 🛠️ Tools & Technologies
 
 | Area | Technologies |
 | :--- | :--- |
