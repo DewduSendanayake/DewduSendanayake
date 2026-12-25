@@ -41,14 +41,14 @@ A few starting points from my work in research, AI, and analytics:
 
 | Project | What it explores | Core tools |
 | :--- | :--- | :--- |
-| **[🫀 Multimodal Anxiety Research](https://github.com/DewduSendanayake/Multimodal-Digital-Biomarkers-for-Personalized-Anxiety-Vulnerability-and-Escalation-Forecasting)** | Team research combining physiological, behavioural, clinical-language, and contextual signals. My component focuses on wearable biosignals, personalized anomaly detection, and short-horizon forecasting. | Python, LSTM autoencoder, Ridge regression, Flutter, ESP32 |
-| **[🌴 Seasonal Travel Recommender](https://github.com/DewduSendanayake/Seasonal-Travel-Recommender)** | A multi-agent assistant for planning Sri Lankan travel around seasons, weather, and user preferences. | LangGraph, FastAPI, React, vector search |
-| **[📚 TextNest AI](https://github.com/DewduSendanayake/TextNest-AI)** | PDF question answering with document retrieval and a locally running language model. | LangChain, FAISS, Mistral 7B, Streamlit |
-| **[🧠 EmbedSense](https://github.com/DewduSendanayake/EmbedSense)** | Semantic text embeddings inside a Chrome extension, using a sandbox for browser-based ML inference. | TensorFlow.js, Universal Sentence Encoder, Manifest V3 |
-| **[📊 Retail Insight 360](https://github.com/DewduSendanayake/Retail-Insight-360)** | A retail-price data warehouse with historical dimension tracking, OLAP analysis, and reporting. | SQL Server, SSIS, SSAS, Power BI |
-| **[🎥 Video Similarity Search](https://github.com/DewduSendanayake/Video-Similarity-Search)** | Content-based video retrieval using sampled frames, visual embeddings, and vector indexing. | CLIP, PyTorch, FAISS, Decord |
+| **[Multimodal Anxiety Research](https://github.com/DewduSendanayake/Multimodal-Digital-Biomarkers-for-Personalized-Anxiety-Vulnerability-and-Escalation-Forecasting)** | Team research combining physiological, behavioural, clinical-language, and contextual signals. My component focuses on wearable biosignals, personalized anomaly detection, and short-horizon forecasting. | Python, LSTM autoencoder, Ridge regression, Flutter, ESP32 |
+| **[Seasonal Travel Recommender](https://github.com/DewduSendanayake/Seasonal-Travel-Recommender)** | A multi-agent assistant for planning Sri Lankan travel around seasons, weather, and user preferences. | LangGraph, FastAPI, React, vector search |
+| **[TextNest AI](https://github.com/DewduSendanayake/TextNest-AI)** | PDF question answering with document retrieval and a locally running language model. | LangChain, FAISS, Mistral 7B, Streamlit |
+| **[EmbedSense](https://github.com/DewduSendanayake/EmbedSense)** | Semantic text embeddings inside a Chrome extension, using a sandbox for browser-based ML inference. | TensorFlow.js, Universal Sentence Encoder, Manifest V3 |
+| **[Retail Insight 360](https://github.com/DewduSendanayake/Retail-Insight-360)** | A retail-price data warehouse with historical dimension tracking, OLAP analysis, and reporting. | SQL Server, SSIS, SSAS, Power BI |
+| **[Video Similarity Search](https://github.com/DewduSendanayake/Video-Similarity-Search)** | Content-based video retrieval using sampled frames, visual embeddings, and vector indexing. | CLIP, PyTorch, FAISS, Decord |
 
-### 🫀 Research Spotlight · From Biosignals to Personalized Forecasts
+### Research Spotlight · From Biosignals to Personalized Forecasts
 
 My final-year research brings together my interests in data science and psychology. Within the team's multimodal framework, my focus is **wearable biosensor forecasting**: using physiological features, individual baselines, an LSTM autoencoder, and a Ridge forecasting stage to explore changes over time.
 
